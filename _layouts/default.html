@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{% if page.path contains '-vi' %}vi{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | escape }}</title>
+<link rel="stylesheet" href="/mjudio-remix-pages/style.css">
+</head>
+<body>
+<div class="ssg-bar" role="navigation" aria-label="SSG Team" lang="en" style="--a:#14161c;--b:#2f3546"><div><a class="ssg-app" href="/mjudio-remix-pages/">Mjudio Remix for Android</a><a class="ssg-home" href="/">SSG Team</a></div></div><!-- /ssg-bar -->
+<main>
+{{ content }}
+</main>
+</body>
+</html>
